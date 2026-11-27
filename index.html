@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FreshStart Hub – Help for First-Year Students</title>
+<meta name="description" content="A simple guide to enrollment, scholarships, and campus services for first-year students.">
+<style>
+  :root{
+    --ink:#1b2a2f;
+    --paper:#f7faf9;
+    --tint:#eaf3f1;
+    --teal:#0b6e6e;
+    --teal-dark:#074b4b;
+    --sun:#ffd166;
+    --line:#cfdcd9;
+    --white:#fff;
+    --radius:10px;
+    --font:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--font);font-size:1.0625rem;line-height:1.65;color:var(--ink);background:var(--paper)}
+  a{color:var(--teal-dark)}
+  :focus-visible{outline:3px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 5px var(--teal-dark)}
+  .wrap{width:min(1080px,92%);margin-inline:auto}
+  section{padding:3.5rem 0}
+  section.alt{background:var(--tint)}
+  h1,h2,h3{line-height:1.2;margin:0 0 .75rem}
+  h1{font-size:clamp(2rem,5vw,3.2rem)}
+  h2{font-size:clamp(1.5rem,3.5vw,2.1rem)}
+  p{max-width:65ch}
+  .skip{position:absolute;left:-999px;top:0;background:var(--sun);color:var(--ink);padding:.6rem 1rem;z-index:10}
+  .skip:focus{left:0}
+  header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+  .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 1rem;padding:.7rem 0}
+  .logo{font-weight:700;font-size:1.2rem;text-decoration:none}
+  nav ul{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem;list-style:none;margin:0;padding:0}
+  nav a{display:block;text-decoration:none;font-weight:600;padding:.4rem .2rem;border-bottom:3px solid transparent}
+  nav a:hover{border-color:var(--teal)}
+  .hero{background:var(--teal);color:var(--white)}
+  .hero p{font-size:1.2rem}
+  .btn{display:inline-block;background:var(--sun);color:var(--ink);font:inherit;font-weight:700;text-decoration:none;padding:.8rem 1.3rem;border-radius:var(--radius);border:2px solid var(--sun);cursor:pointer;margin:0 .6rem .6rem 0}
+  .btn:hover{background:var(--white);border-color:var(--white)}
+  .btn.ghost{background:transparent;color:var(--white);border-color:var(--white)}
+  .btn.ghost:hover{background:var(--white);color:var(--teal-dark)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;padding:0;list-style:none;counter-reset:s}
+  .steps li{counter-increment:s;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+  .steps li::before{content:"Step " counter(s);display:block;font-weight:700;color:var(--teal);margin-bottom:.3rem}
+  .group{margin-top:1.8rem}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem;padding:0;list-style:none}
+  .cards li{background:var(--white);border:1px solid var(--line);border-left:6px solid var(--teal);border-radius:var(--radius);padding:.8rem 1.2rem}
+  .cards h4{margin:0 0 .3rem;font-size:1.1rem}
+  .cards p{margin:0}
+  details{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:.8rem 1.1rem;margin-bottom:.7rem}
+  summary{cursor:pointer;font-weight:600}
+  details p{margin-bottom:0}
+  form{display:grid;gap:1rem;max-width:560px}
+  label{font-weight:600;display:block;margin-bottom:.2rem}
+  .hint{font-size:.9rem;margin:0 0 .3rem}
+  input,textarea{font:inherit;padding:.6rem .8rem;border:2px solid var(--ink);border-radius:var(--radius);background:var(--white);width:100%}
+  input:user-invalid,textarea:user-invalid{border-color:#a1221c;background:#fff4f3}
+  button.btn{background:var(--teal);color:var(--white);border-color:var(--teal);justify-self:start}
+  button.btn:hover{background:var(--teal-dark);border-color:var(--teal-dark);color:var(--white)}
+  footer{background:var(--ink);color:#e8f0ee;padding:1.5rem 0;font-size:.95rem}
+  footer a{color:var(--su
